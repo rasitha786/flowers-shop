@@ -1,0 +1,8 @@
+.app {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #fff5f7 0%, #ffe6f0 100%);
+}
+
+#root {
+  min-height: 100vh;
+}
